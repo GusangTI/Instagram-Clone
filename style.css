@@ -1,0 +1,127 @@
+@font-face {
+    font-family: Ig;
+    src: url(font/Fontspring-DEMO-blue_vinyl_bold_ps_ot.otf);
+}
+@font-face {
+    font-family: roboto;
+    src: url(font/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+
+body{
+    background-color: rgb(78, 78, 78);
+    text-align: center;
+    font-family: roboto;
+}
+
+
+h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* SIMULADOR DE CELULAR */
+main {
+    margin: auto;
+    border: 5px solid black;
+    background-color: white;
+    font-size: 2rem;
+    border-radius: 10px;
+    width: 300px;
+    height: 460px;
+    overflow-y: scroll;
+}
+/*TOPO*/
+header {
+    padding: 0.2em;
+    margin: 0;
+    display: flex;
+    font-family: Ig;
+    font-size: 0.9rem;
+    border-bottom: 1px solid grey;
+}
+
+/* PERFIL */ 
+.name-local {
+    margin: 10px 0 10px 0;
+    padding-right: 4.5em;
+}
+.photo {
+    border-radius: 50%;
+    width: 20%;
+    float: left;
+    margin-bottom: 0.2em;
+    padding-left: 0.2em;
+}
+.name {
+    margin: 0;
+    font-size: 0.70rem;
+    font-weight: bold;
+    padding-top: 0.2em;
+}
+.local {
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: 400;    
+}
+.local2 {
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: 400;
+    padding-right: 0.8em;   
+}
+.local3 {
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: 400;
+    padding-right: 4.5em;   
+}
+
+/* POST */
+.post {
+    margin-top: 0;
+    width: 100%;
+}
+
+/* BOTÃO DE LIKE/COMMENT/SEND*/ 
+.button {
+    display: flex;
+    gap: 0.25em;
+    padding-left: 0.28em;
+    padding-bottom: 15px;
+}
+
+/* LIKES E COMENTARIOS*/
+span {
+    font-weight: bold;
+}
+.likes {
+    font-size: 0.625rem;
+    font-weight: bold;
+    padding-right: 21em;
+    margin-top: 0em;
+}
+.comment {
+    font-size: 0.7rem;
+    padding-right: 10em;
+    margin-top: 0em;
+    font-weight: 400;
+    padding-bottom: 20px;
+    border-bottom: 1px solid grey;
+}
+.comment2 {
+    font-size: 0.7rem;
+    padding-right: 9em;
+    margin-top: 0em;
+    font-weight: 400;
+    padding-bottom: 20px;
+    border-bottom: 1px solid grey;
+}
+.comment3 {
+    font-size: 0.7rem;
+    padding-right: 9em;
+    margin-top: 0em;
+    font-weight: 400;
+    padding-bottom: 20px;
+    border-bottom: 1px solid grey;
+}
+
